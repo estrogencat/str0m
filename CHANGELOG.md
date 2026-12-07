@@ -1,5 +1,7 @@
 # Unreleased
 
+  * Configure the receive stream NACK window through the direct API #1178
+
 # 0.26.0
 
   * Follow libWebRTC ICE nominations after NAT rebinding #1168
